@@ -11,10 +11,10 @@ chore | 이외 잡다한 작업들
 
 ## Merge 방식
 
-squash merge 방식을 사용
+`squash merge` 방식을 사용
 
 ## PR 제목
 
-[scope] prefix: message 방식의 양식 사용
+`[scope] prefix: message` 방식의 양식 사용
 
 ex) [BE] feat: 게시판 엔티티 구현
